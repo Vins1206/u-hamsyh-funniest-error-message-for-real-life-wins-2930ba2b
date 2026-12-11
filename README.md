@@ -9,12 +9,13 @@ realistic error code. Pure Python stdlib, no dependencies.
 
 ## The entry
 
-> Error 404: Keys not found, they were in your hand five seconds ago and have now entered witness protection.
+> ERR_UNEXPECTED_ITEM: Self-checkout panicked, weighed your patience, found it three grams too heavy, and called for assistance.
 
-19 words, 107 characters, one sentence. The joke lands on the first read
-(lost keys everyone knows), the code `404` is the deadpan classic for
-"not found", and the punchline — witness protection — sits at the very
-end, after the concrete detail "five seconds ago".
+16 words, 126 characters, one sentence. The joke lands on the first read
+(everyone has fought a self-checkout), the code `ERR_UNEXPECTED_ITEM`
+is the machine's own deadpan language, and the punchline — "called for
+assistance" — sits at the very end, after the concrete detail
+"three grams too heavy".
 
 ## How to run
 

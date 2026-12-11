@@ -8,8 +8,8 @@ realistic error code) to /output/entry.txt.
 from pathlib import Path
 
 ENTRY = (
-    "Error 404: Keys not found, they were in your hand five seconds ago "
-    "and have now entered witness protection."
+    "ERR_UNEXPECTED_ITEM: Self-checkout panicked, weighed your patience, "
+    "found it three grams too heavy, and called for assistance."
 )
 
 
